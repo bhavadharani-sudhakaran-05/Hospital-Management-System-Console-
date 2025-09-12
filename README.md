@@ -24,4 +24,4 @@
 
 🖥️ How to Run
    Clone the repository:
-   git clone https://github.com/bhavadharani-sudhakaran-05/Hospital-Management-System-Console
+   git clone https://github.com/bhavadharani-sudhakaran-05/Hospital-Management-System-Console-
